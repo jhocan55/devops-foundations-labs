@@ -1,0 +1,5 @@
+# The declaration for the crontab job bellow
+# In exam.sh there is an implementation to only modify 
+# the file sales.txt during the months of the studies.
+
+* * * * * ~/LinuxExam/exam_CASTANEDA/exam_bash/exam.sh
